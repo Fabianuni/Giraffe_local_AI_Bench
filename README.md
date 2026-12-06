@@ -7,11 +7,11 @@ An experiment in local AI-powered code generation using Alibaba's Qwen4-35B-A3B.
 
 The goal was to recreate an animated 3D giraffe scene using a locally running LLM, without relying on cloud-based AI APIs.
 
-## 🚀 Live Demo
+## 🚀 Live Demos
 
 - ☀️ [Giraffe by Day](https://fabianuni.github.io/Giraffe_local_AI_Bench/day/)
-- 🌙 [Giraffe by Night](https://fabianuni.github.io/Giraffe_local_AI_Bench/night/) – A night-time variation was also added for comparison
-
+- 🌙 [Giraffe by Night](https://fabianuni.github.io/Giraffe_local_AI_Bench/night/) – Also added a night-time variation for comparison.
+  
 ## 🖥️ Hardware & Stack
 
 | Component | Configuration |
