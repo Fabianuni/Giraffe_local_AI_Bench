@@ -9,8 +9,8 @@ The goal was to recreate an animated 3D giraffe scene using a locally running LL
 
 ## 🚀 Live Demo
 
-- ☀️ [Giraffe by Day] (https://github.com/Fabianuni/Giraffe_local_AI_Bench/day/)
-- 🌙 [Giraffe by Night](https://github.com/Fabianuni/Giraffe_local_AI_Bench/night/)) – A night-time variation was also added for comparison
+- ☀️ [Giraffe by Day](https://fabianuni.github.io/Giraffe_local_AI_Bench/day/)
+- 🌙 [Giraffe by Night](https://fabianuni.github.io/Giraffe_local_AI_Bench/night/) – A night-time variation was also added for comparison
 
 ## 🖥️ Hardware & Stack
 
