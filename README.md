@@ -9,7 +9,8 @@ The goal was to recreate an animated 3D giraffe scene using a locally running LL
 
 ## 🚀 Live Demo
 
-👉 [Try the interactive Giraffe](INSERT-LIVE-DEMO-URL)
+- ☀️ [Giraffe by Day] (https://github.com/Fabianuni/Giraffe_local_AI_Bench/day/)
+- 🌙 [Giraffe by Night](DEIN-LINK) – also added a night-time variation for comparison
 
 ## 🖥️ Hardware & Stack
 
